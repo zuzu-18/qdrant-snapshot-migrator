@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+snapshots/
+logs/
+site_status.json
+*.log
